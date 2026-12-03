@@ -1,0 +1,22 @@
+# Dependencies
+/node_modules/
+
+# Static assets and pages
+/public/
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+config.env
+atlas-credentials.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+/public/js/mapbox-config.js
