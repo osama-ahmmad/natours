@@ -26,7 +26,7 @@ app.use((req, res, next) => {
 app.use('/api/v1/tours', tourRouter); // tourRouter is become a sub application
 app.use('/api/v1/users', userRouter);
 
-app.all('*', (req, res, next) => {
+app.all('/{*splat}', (req, res, next) => {
   next(new AppError(`Can't find ${req.originalUrl} on this server!`, 404));
 });
 
