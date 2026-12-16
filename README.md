@@ -46,7 +46,7 @@ The user API paths are registered, but their handlers are placeholders and curre
 │   └── tourModel.js             # Mongoose tour schema and model
 ├── routes/
 │   ├── tourRoutes.js            # Tour endpoints
-│   └── userRouts.js             # User endpoints (filename as currently named)
+│   └── userRoutes.js            # User endpoints
 ├── dev-data/
 │   ├── data/                    # JSON data and development import utility
 │   ├── img/                     # Development images

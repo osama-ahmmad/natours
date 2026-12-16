@@ -16,7 +16,7 @@ exports.getAllTours = catchAsync(async (req, res, next) => {
     .filter()
     .sort()
     .limitFields()
-    .pagindate();
+    .paginate();
   const tours = await features.query;
 
   // SEND RESPONSE
